@@ -10,20 +10,20 @@ Objective: Turn the two raw image collections into clean, consistently formatted
    Download 250 Russian Blue images.
 - Complete
    Store the datasets in separate folders.
-- Pending
+- Complete
    Inspect images for corruption, duplicates and unsuitable samples.
-- Pending
+- Complete
    Neutralize filenames and remove unnecessary metadata.
-- Pending
+- Complete
    Resize/crop and normalize images.
-- Pending
+- Complete
    Create training/testing splits.
-- Pending
+- Complete
    Implement PyTorch Dataset and DataLoader.
 Completion criteria: We can load batches of correctly formatted, independently sampled images from both domains.
 
 ## Phase 2 — Model implementation
-Not started
+Started
 
 Architecture → losses → model integration
 
