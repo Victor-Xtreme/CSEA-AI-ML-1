@@ -1,5 +1,5 @@
 ## Phase 1 — Dataset preparation
-In progress
+Complete for the current dataset (200 Russian Blue images; visual suitability review deferred)
 
 Data acquisition → preprocessing → DataLoader
 
@@ -7,11 +7,13 @@ Objective: Turn the two raw image collections into clean, consistently formatted
 - Complete
    Download 100 Grumpy Cat images.
 - Complete
-   Download 250 Russian Blue images.
+   Collect 200 Russian Blue images.
 - Complete
    Store the datasets in separate folders.
 - Complete
-   Inspect images for corruption, duplicates and unsuitable samples.
+   Check image readability and exact duplicates; no issues were found.
+- Deferred
+   Visually review images for unsuitable samples.
 - Complete
    Neutralize filenames and remove unnecessary metadata.
 - Complete
@@ -23,34 +25,35 @@ Objective: Turn the two raw image collections into clean, consistently formatted
 Completion criteria: We can load batches of correctly formatted, independently sampled images from both domains.
 
 ## Phase 2 — Model implementation
-Started
+Complete
 
 Architecture → losses → model integration
 
 Objective: Implement CycleGAN ourselves, understanding what each component does.
-- Implement the two generators (A → B and B → A).
-- Implement the two PatchGAN discriminators.
-- Implement adversarial loss.
-- Implement cycle-consistency loss.
-- Implement identity loss.
-- Implement the replay buffer.
-- Combine everything into the CycleGAN training model.
-- Write basic shape and forward-pass tests.
+- Complete: Implement the two generators (A → B and B → A).
+- Complete: Implement the two PatchGAN discriminators.
+- Complete: Implement adversarial loss.
+- Complete: Implement cycle-consistency loss.
+- Complete: Implement identity loss.
+- Complete: Implement the replay buffer.
+- Complete: Combine everything into the CycleGAN training model.
+- Complete: Write basic shape and forward-pass tests.
 Completion criteria: All four networks perform forward passes, all losses calculate correctly, and gradients propagate through the complete training system.
 
 ## Phase 3 — Training
-Not started
+Started
 
 Training loop → optimization → checkpoints
 
 Objective: Train the model and observe whether it actually learns the desired transformations.
-- Implement the training loop.
-- Configure optimizers and learning-rate scheduling.
-- Train generators and discriminators alternately.
-- Track individual losses.
-- Save checkpoints.
-- Generate sample translations at regular intervals.
-- Monitor training stability and adjust hyperparameters.
+- Complete: Implement one alternating generator/discriminator training step.
+- Complete: Add the epoch-level training loop.
+- Complete: Configure Adam optimizers for generators and discriminators.
+- Complete: Add linear learning-rate scheduling.
+- Complete: Track individual losses per epoch.
+- Complete: Save and resume from checkpoints.
+- Complete: Generate sample translations at regular intervals.
+- Pending: Run training, review quality and stability, then adjust hyperparameters.
 Completion criteria: We have a trained model that produces recognizable domain transformations, with reproducible checkpoints.
 
 ## Phase 4 — Evaluation and inference

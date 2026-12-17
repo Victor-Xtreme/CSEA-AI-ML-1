@@ -71,6 +71,7 @@ def create_dataloader(
     num_workers: int = 0,
     seed: int | None = None,
     drop_last: bool = False,
+    pin_memory: bool = False,
 ) -> DataLoader:
     """Build a DataLoader yielding batches with ``A`` and ``B`` tensors."""
     if batch_size < 1:
@@ -85,5 +86,6 @@ def create_dataloader(
         shuffle=shuffle,
         num_workers=num_workers,
         drop_last=drop_last,
+        pin_memory=pin_memory,
         generator=generator,
     )
